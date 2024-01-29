@@ -17,7 +17,7 @@ Echa un vistazo a nuestra lista de juegos disponibles y selecciona tu favorito p
 | [ARK: Survival Evolved](LINK_A_CONFIGURACION) | Avanzada             |
 | [Unturned](LINK_A_CONFIGURACION)       | Fácil                       |
 | [Assetto Corsa](LINK_A_CONFIGURACION)  | Moderada                    |
-| [Project Zomboid](LINK_A_CONFIGURACION)| Avanzada                    |
+| [Project Zomboid](Project_Zomboid)| Avanzada                    |
 
 
 Para más información sobre cada juego y detalles específicos de configuración del servidor
