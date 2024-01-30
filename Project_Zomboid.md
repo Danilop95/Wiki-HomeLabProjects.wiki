@@ -63,8 +63,8 @@ Le damos clic y empezamos a editar:
 
 ## Gestión de Archivos del Servidor
 Administrar los archivos de tu servidor es esencial para el mantenimiento y la personalización del juego. Existen dos métodos principales para editar los archivos de tu servidor:
-- [Vía Web](#Vía-Web)(Mas comodo pero el limite de subida es de 250mb)
-- [Vía SFTP](#Vía-SFTP)(Sin limite de subida)
+- [Vía Web](#Vía-Web) (Mas comodo pero el limite de subida es de 250mb)
+- [Vía SFTP](#Vía-SFTP) (Sin limite de subida)
 
 ### Vía Web
 La interfaz web del Panel Homelab permite una gestión de archivos fácil y directa. Aquí puedes:
@@ -76,13 +76,15 @@ La interfaz web del Panel Homelab permite una gestión de archivos fácil y dire
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/46957c57-1194-41ac-a6ca-77ad4a549bdd)
 
 ### Vía SFTP
-Recomendasmos:[WinSCP](https://winscp.net/eng/download.php)
 Para archivos más grandes o para una gestión más avanzada, SFTP es la solución ideal. Con un cliente SFTP, puedes:
 - Conectarte al servidor de archivos sin un límite de tamaño de subida.
 - Transferir archivos de manera segura entre tu dispositivo local y el servidor.
 - Editar archivos en tu editor local favorito y luego subirlos al servidor.
 
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/6a373173-0df0-41e3-b097-4991441e4499)
+Recomendasmos: **[WinSCP](https://winscp.net/eng/download.php)**
+> :warning: **Advertencia**: Necesitas un programa para poder acceder por SFTP. Recomendamos usar **[WinSCP](https://winscp.net/eng/download.php)**, que es una opción segura y fácil de usar.
+
 
 ## Seguridad y Backups
 
