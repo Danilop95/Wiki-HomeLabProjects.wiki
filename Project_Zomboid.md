@@ -7,6 +7,9 @@
   - [Vía SFTP](#Vía-SFTP)
 - [Seguridad y Backups](#seguridad-y-backups)
 - [Reinstalar server](#reinstalar-server)
+- **[Instalación de MODS](#MODS)**
+  - [Cliente](#Cliente)
+  - [Servidor](#Servidor)
 - [Solución de Problemas](#solución-de-problemas)
 - [FAQs](#faqs)
 
@@ -111,6 +114,28 @@ Confirmas:
 
 
 ## MODS
+### Cliente 
+  **Vamos a la Workshop**
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/1991041d-1ffb-4845-b903-ef0a3443ec93)
+  
+**Elige un Mod:** Navega por el Workshop para encontrar un mod que te interese. Puedes buscar mods específicos o explorar las categorías disponibles.
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/a0ccdad5-9ebf-434a-b3b6-62ee2839f995)
+
+
+   **Suscríbete al Mod:** Cuando encuentres un mod que te guste, ábrelo y haz clic en el botón "Suscribirse". Esto iniciará automáticamente la descarga e instalación del mod.
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/9bc575a1-ecac-4971-9e6c-5c3f1e185fd2)
+
+**Espera la Instalación:** Si Project Zomboid está abierto, ciérralo y vuélvelo a abrir para que el mod se instale correctamente. Steam descargará automáticamente el mod y lo instalará en la carpeta correcta.
+
+**Activa el Mod en el Juego:** Una vez que inicies Project Zomboid, ve al menú "Mods" en la pantalla principal. Aquí deberías ver una lista de los mods que has instalado. Marca la casilla junto al mod que deseas activar.
+
+
+
+
+### Servidor
 
 Para instalar mods en tu servidor de Project Zomboid a través del Panel HomeLabProjects, sigue estos pasos:
 
@@ -139,17 +164,19 @@ Para instalar mods en tu servidor de Project Zomboid a través del Panel HomeLab
 
    **Vamos a la descripción del mod**
 
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/347aa9f7-c8a5-4fd0-8ef3-d0e68d7ce345)
+
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/bd112ceb-d4c1-4f87-b791-63f064dc0631)
 
 
 
-   - En la línea que contiene `Mods=`, agrega el Mod ID. Para instalar múltiples mods, sepáralos con punto y coma (`;`). Por ejemplo:
+   - En la línea que contiene ``Mods=``, agrega el **Mod ID**. Para instalar múltiples mods, sepáralos con punto y coma (`;`). Por ejemplo:
      ```
      Mods=modoptions;BetterSortCC;TheStar;...
      ```
 
 6. **Encuentra la línea WorkshopItems=**:
-   - Aquí es donde debes poner los ID de los artículos del Workshop. También deben estar separados por punto y coma (`;`). Ejemplo:
+   - Aquí es donde debes poner los ID de los artículos del Workshop(**Workshop ID:**). También deben estar separados por punto y coma (`;`). Ejemplo:
      ```
      WorkshopItems=125325235;123892716948;283578623785;634634;...
      ```
