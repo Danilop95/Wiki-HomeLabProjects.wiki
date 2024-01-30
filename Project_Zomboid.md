@@ -8,7 +8,7 @@
   - [Vía Web](#Vía-Web)
   - [Vía SFTP](#Vía-SFTP)
 - [Seguridad y Backups](#seguridad-y-backups)
-- [Reinstalar server](#reinstalar-server)
+- [Reinstalar server (Volver a instalación inicial)](#reinstalar-server)
 - **[Instalación de MODS](#MODS)**
   - [Cliente](#Cliente)
   - [Servidor](#Servidor)
