@@ -63,8 +63,8 @@ Le damos clic y empezamos a editar:
 
 ## Gestión de Archivos del Servidor
 Administrar los archivos de tu servidor es esencial para el mantenimiento y la personalización del juego. Existen dos métodos principales para editar los archivos de tu servidor:
-- [Vía Web](Vía-Web)(Mas comodo pero el limite de subida es de 250mb)
-- [Vía SFTP](Vía-SFTP)(Sin limite de subida)
+- [Vía Web](#Vía-Web)(Mas comodo pero el limite de subida es de 250mb)
+- [Vía SFTP](#Vía-SFTP)(Sin limite de subida)
 
 ### Vía Web
 La interfaz web del Panel Homelab permite una gestión de archivos fácil y directa. Aquí puedes:
