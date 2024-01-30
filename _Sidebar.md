@@ -1,6 +1,6 @@
 ## HomeLabProjects Wiki
 
--[**Inicio**](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki)
+- [**Inicio**](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki)
 - **Repositorios**
 - **Proyectos**
 - **Issues**
