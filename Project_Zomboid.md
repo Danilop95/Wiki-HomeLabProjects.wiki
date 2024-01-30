@@ -3,6 +3,7 @@
 - [Configuración del Servidor](#configuración-del-servidor)
 - [Administración del Servidor](#administración-del-servidor)
 - [Seguridad y Backups](#seguridad-y-backups)
+- [Reinstalar server](#reinstalar-server)
 - [Solución de Problemas](#solución-de-problemas)
 - [FAQs](#faqs)
 
@@ -65,6 +66,17 @@ Dirijete a la pestaña de backups en el panel:
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/8e3dbde3-29ba-4e81-bea7-5d970a806758)
 aquí podrás crear un Backup de tu servidor:
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/6f87704b-342c-4ec9-9864-7e1be35f9e4b)
+
+## Reinstalar server
+Reinstalar tu servidor es básicamente como hacerle un reset y empezar de nuevo con la configuración inicial.
+
+Ve a la pestaña "Setting":
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/4858c392-46d0-4b5b-8a3c-2493c8c2263f)
+
+Confirmas:
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/3796ec84-2dc6-4dc6-b132-4053ed37e701)
 
 
 
