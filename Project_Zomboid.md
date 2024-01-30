@@ -20,6 +20,8 @@ hay dos formas de acceder al servidor:
 
   ### Desde steam
 
+**Debe tener el juego cerrado**
+
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/4e5b1c26-cbfa-47ca-9718-bdcb8cc62a01)
 
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/07e0119f-57d9-4c60-bb9e-4f27b5dac070)
