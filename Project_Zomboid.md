@@ -32,11 +32,13 @@ hay dos formas de acceder al servidor:
 
   ## Desde el juego
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/a339f1fe-5a8c-4b94-ba50-e3b187a35cc5)
-![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/ffc49d1e-191b-4150-948d-b94ed77ac529)
-rellena con los datos del server [Acceso como admin](#configuración-del-servidor)
 
-si quieres acceder cómo administrador presta atención a :
-| Admin Username/Password | Las credenciales para acceder al servidor como administrador. |
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/ffc49d1e-191b-4150-948d-b94ed77ac529)
+
+Rellena el formulario que esta enmarcadoe n rojo con la informacion de tu servidor [info](#configuración-del-servidor)
+
+**🪪 Si quieres acceder cómo administrador presta atención a :**
+| Admin Username/Password | Esta informacion se encuentra en [Configuración del servidor](#configuración-del-servidor)
 ## Configuración del Servidor
 
 ¿Listo para configurar tu servidor? Dirígete a la **Startup**
