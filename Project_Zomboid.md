@@ -8,7 +8,7 @@
   - [Vía Web](#Vía-Web)
   - [Vía SFTP](#Vía-SFTP)
 - [Seguridad y Backups](#seguridad-y-backups)
-- [Reinstalar server (Volver a instalación inicial)](#reinstalar-server)
+- [Reinstalar server -> Volver a instalación inicial](#reinstalar-server)
 - **[Instalación de MODS](#MODS)**
   - [Cliente](#Cliente)
   - [Servidor](#Servidor)
@@ -118,8 +118,9 @@ Dirijete a la pestaña de backups en el panel:
 aquí podrás crear un Backup de tu servidor:
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/6f87704b-342c-4ec9-9864-7e1be35f9e4b)
 
-## Reinstalar server
-Reinstalar tu servidor es básicamente como hacerle un reset y empezar de nuevo con la configuración inicial.
+## Reinstalar servidor
+
+La opción de reinstalar tu servidor es esencialmente como hacerle un reset y comenzar de nuevo con la configuración inicial. Esto puede ser útil en situaciones en las que necesitas restablecer por completo el estado de tu servidor a su configuración original. A continuación, se explicará en detalle qué implica esta opción y cómo afecta a tu servidor.
 
 Ve a la pestaña "Setting":
 
