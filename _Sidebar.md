@@ -39,5 +39,3 @@ Ayuda y recursos:
 - **Soporte**
 - **Comunidad**
 - **Versión de GitHub**
-
-Este es solo un ejemplo de cómo podría ser una sidebar en GitHub, y el diseño real puede variar según las preferencias de diseño de la plataforma. Recuerda que
