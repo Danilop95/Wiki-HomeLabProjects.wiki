@@ -3,6 +3,8 @@
 - [Configuración del Servidor](#configuración-del-servidor)
 - [Administración del Servidor](#administración-del-servidor)
 - [Gestión de Archivos del Servidor](#Gestión-de-Archivos-del-Servidor)
+  - [Vía Web](#Vía-Web)
+  - [Vía SFTP](#Vía-SFTP)
 - [Seguridad y Backups](#seguridad-y-backups)
 - [Reinstalar server](#reinstalar-server)
 - [Solución de Problemas](#solución-de-problemas)
@@ -82,7 +84,8 @@ Para archivos más grandes o para una gestión más avanzada, SFTP es la soluci�
 - Editar archivos en tu editor local favorito y luego subirlos al servidor.
 
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/6a373173-0df0-41e3-b097-4991441e4499)
-Recomendasmos: **[WinSCP](https://winscp.net/eng/download.php)**
+
+🔑 La **contraseña** de acceso es la misma que la que usas para iniciar sesion en la web
 > :warning: **Advertencia**: Necesitas un programa para poder acceder por SFTP. Recomendamos usar **[WinSCP](https://winscp.net/eng/download.php)**, que es una opción segura y fácil de usar.
 
 
@@ -103,6 +106,9 @@ Ve a la pestaña "Setting":
 Confirmas:
 
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/3796ec84-2dc6-4dc6-b132-4053ed37e701)
+
+> :warning: **Advertencia**: Asegúrate de realizar una copia de seguridad de tus archivos antes de proceder con la reinstalación del servidor para evitar la pérdida de datos.
+
 
 
 
