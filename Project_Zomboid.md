@@ -110,6 +110,52 @@ Confirmas:
 > :warning: **Advertencia**: Asegúrate de realizar una copia de seguridad de tus archivos antes de proceder con la reinstalación del servidor para evitar la pérdida de datos.
 
 
+## MODS
+
+Para instalar mods en tu servidor de Project Zomboid a través del Panel HomeLabProjects, sigue estos pasos:
+
+1. **Accede a tus archivos**:
+   - Ve a la [sección de archivos.](#Gestión-de-Archivos-del-Servidor)
+
+2. **Navega a la carpeta .cache**:
+   - Dentro de los archivos del servidor, localiza y accede a la carpeta `.cache`.
+
+3. **Entra en la carpeta Server**:
+   - Sigue navegando hasta que encuentres la carpeta `Server`.
+
+4. **Edita el archivo Project.ini**:
+   - Busca el archivo `"Nombre de tu server".ini` y ábrelo para editarlo.
+
+5. **Modifica la línea Mods=**:
+   - Obtén el ID del Workshop del mod que deseas instalar, además del Mod ID.
+  
+  **Vamos a la Workshop**
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/1991041d-1ffb-4845-b903-ef0a3443ec93)
+  
+  **Buscamos los mods**
+    
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/28cddcd1-d19d-4dbd-bd5f-2cdbf3f18946)
+
+   **Vamos a la descripción del mod**
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/bd112ceb-d4c1-4f87-b791-63f064dc0631)
+
+
+
+   - En la línea que contiene `Mods=`, agrega el Mod ID. Para instalar múltiples mods, sepáralos con punto y coma (`;`). Por ejemplo:
+     ```
+     Mods=modoptions;BetterSortCC;TheStar;...
+     ```
+
+6. **Encuentra la línea WorkshopItems=**:
+   - Aquí es donde debes poner los ID de los artículos del Workshop. También deben estar separados por punto y coma (`;`). Ejemplo:
+     ```
+     WorkshopItems=125325235;123892716948;283578623785;634634;...
+     ```
+
+Recuerda guardar los cambios en el archivo `"Nombre de tu server".ini` y reiniciar tu servidor para que los mods se apliquen correctamente. 
+> :warning: **Advertencia**: Es recomendable hacer una copia de seguridad de tus archivos antes de realizar cualquier cambio para evitar la pérdida de datos.
 
 
 ## Solución de Problemas
