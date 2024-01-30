@@ -1,5 +1,7 @@
 ## Tabla de Contenido
 - [Acceso al server](#Acceso-al-server)
+  - [Desde steam](#Desde-Steam)
+  - [Desde el juego](#Desde-el-juego)
 - [Configuración del Servidor](#configuración-del-servidor)
 - [Administración del Servidor](#administración-del-servidor)
 - [Gestión de Archivos del Servidor](#Gestión-de-Archivos-del-Servidor)
@@ -14,6 +16,19 @@
 - [FAQs](#faqs)
 
 ## Acceso al server
+hay dos formas de acceder al servidor:
+
+  ### Desde steam
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/4e5b1c26-cbfa-47ca-9718-bdcb8cc62a01)
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/07e0119f-57d9-4c60-bb9e-4f27b5dac070)
+
+**AÑADE LA IP DEL SERVIDOR**
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/39fea523-f034-4d2b-8bb1-904801a50ee5)
+
+  ## Desde el juego
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/a339f1fe-5a8c-4b94-ba50-e3b187a35cc5)
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/ffc49d1e-191b-4150-948d-b94ed77ac529)
 rellena con los datos del server [Acceso como admin](#configuración-del-servidor)
