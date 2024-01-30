@@ -7,8 +7,8 @@
 - [Gestión de Archivos del Servidor](#Gestión-de-Archivos-del-Servidor)
   - [Vía Web](#Vía-Web)
   - [Vía SFTP](#Vía-SFTP)
-- [Seguridad y Backups](#seguridad-y-backups)
-- [Reinstalar server -> Volver a instalación inicial](#reinstalar-server)
+- [Seguridad y Backups](seguridad-y-backups)
+- [Reinstalar server (Volver a instalación inicial)](#reinstalar-server)
 - **[Instalación de MODS](#MODS)**
   - [Cliente](#Cliente)
   - [Servidor](#Servidor)
@@ -111,14 +111,7 @@ Para archivos más grandes o para una gestión más avanzada, SFTP es la soluci�
 > :warning: **Advertencia**: Necesitas un programa para poder acceder por SFTP. Recomendamos usar **[WinSCP](https://winscp.net/eng/download.php)**, que es una opción segura y fácil de usar.
 
 
-## Seguridad y Backups
-
-Dirijete a la pestaña de backups en el panel:
-![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/8e3dbde3-29ba-4e81-bea7-5d970a806758)
-aquí podrás crear un Backup de tu servidor:
-![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/6f87704b-342c-4ec9-9864-7e1be35f9e4b)
-
-## Reinstalar servidor
+## Reinstalar server
 
 La opción de reinstalar tu servidor es esencialmente como hacerle un reset y comenzar de nuevo con la configuración inicial. Esto puede ser útil en situaciones en las que necesitas restablecer por completo el estado de tu servidor a su configuración original. A continuación, se explicará en detalle qué implica esta opción y cómo afecta a tu servidor.
 
