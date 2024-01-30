@@ -1,0 +1,74 @@
+## Tabla de Contenido
+- [Acceso al server](#Acceso-al-server)
+- [Configuración del Servidor](#configuración-del-servidor)
+- [Administración del Servidor](#administración-del-servidor)
+- [Seguridad y Backups](#seguridad-y-backups)
+- [Solución de Problemas](#solución-de-problemas)
+- [FAQs](#faqs)
+
+## Acceso al server
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/a339f1fe-5a8c-4b94-ba50-e3b187a35cc5)
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/ffc49d1e-191b-4150-948d-b94ed77ac529)
+rellena con los datos del server [Acceso como admin](#configuración-del-servidor)
+
+si quieres acceder cómo administrador presta atención a :
+| Admin Username/Password | Las credenciales para acceder al servidor como administrador. |
+## Configuración del Servidor
+
+¿Listo para configurar tu servidor? Dirígete a la **Startup**
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/a1b535ca-1f5d-4e0e-b3f1-1689c1d7d464)
+| Variable          | Descripción |
+|-------------------|-------------|
+| Server Name       | Es el nombre interno del servidor, usado para los archivos de guardado y configuración. |
+| Admin Username/Password | Las credenciales para acceder al servidor como administrador. |
+| Steamport         | Define el puerto UDP del servidor. |
+| Max Players       | El número máximo de jugadores que pueden conectarse al servidor. |
+| Steam Beta Branch | Permite seleccionar una rama beta de Steam para la instalación. |
+| Steam Auto Update | Activa o desactiva la actualización automática del servidor. |
+
+
+## Administración del Servidor
+
+Una vez dentro del servidor con la cuenta de Administrador nos saldran nuevas opciones:
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/993e81ce-9644-4dcd-afaa-26c698e6dda2)
+
+ nos interesa la pestaña de "Admin"
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/9204ad1f-752c-4d2f-9288-78cb04248e08)
+
+Le damos clic y empezamos a editar:
+
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/82068e0e-2216-4f23-a8ea-fcab28bc8e75)
+
+| Opción del Panel de Administrador | Descripción |
+|-----------------------------------|-------------|
+| Ver base de datos                 | Permite al administrador acceder y gestionar la base de datos del servidor. |
+| Recuento de paquetes              | Muestra estadísticas sobre los paquetes de datos transmitidos por el servidor. |
+| Revisar tus estadísticas          | Proporciona una visión general de las métricas y estadísticas del servidor. |
+| Opciones de mundo abierto         | Permite personalizar las opciones para el mundo del juego, como la generación de recursos. |
+| Editar tus privilegios de administrador | Modifica los niveles de acceso y permisos para cuentas de administrador. |
+| Control del clima                 | Ajusta y configura el clima y las condiciones meteorológicas dentro del juego. |
+| Buscador de objetos               | Facilita la búsqueda y gestión de objetos dentro del servidor. |
+| Mostrar estadísticas              | Exhibe diversas estadísticas y datos de rendimiento del servidor. |
+| Ver opciones del servidor         | Accede a la configuración general del servidor para realizar ajustes. |
+| Zona sin PVP                      | Configura áreas específicas del mapa donde no está permitido el combate entre jugadores. |
+| Lista de facciones (0)            | Gestiona las facciones o grupos de jugadores dentro del servidor. |
+| Lista de refugios (0)             | Supervisa y administra los refugios creados por los jugadores. |
+| Añadir zona segura                | Designa áreas del mapa como zonas seguras donde los jugadores están protegidos. |
+| Ver tickets                       | Revisa y gestiona los tickets o informes enviados por los jugadores. |
+| Mini marcador                     | Personaliza el minimapa y las marcas de ubicación para los jugadores. |
+
+
+## Seguridad y Backups
+
+Dirijete a la pestaña de backups en el panel:
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/8e3dbde3-29ba-4e81-bea7-5d970a806758)
+aquí podrás crear un Backup de tu servidor:
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/6f87704b-342c-4ec9-9864-7e1be35f9e4b)
+
+
+
+## Solución de Problemas
+
+## FAQs
+
