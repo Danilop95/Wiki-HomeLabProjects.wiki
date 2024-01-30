@@ -1,4 +1,4 @@
-## Sidebar GitHub
+## Wiki HomeLabProjects
 
 ![Logo HomeLabProjects](https://github.com/Danilop95/web-img-repo/blob/main/Marca/Render_3d_server/server-render.png?raw=true)
 
