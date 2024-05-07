@@ -1,7 +1,6 @@
 ## HomeLabProjects Wiki
 
 - [**Inicio**](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki)
-- [**Empezando**](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Empezando)
 - [**Guía de Configuración y Administración de VPS**](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Guía-de-Configuración-y-Administración-de-VPS)
 - [**Catálogo de Juegos**](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Catálogo-de-Juegos)
   - [7 Days to Die](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/7-Days-to-Die)
