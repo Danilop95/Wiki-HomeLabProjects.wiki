@@ -23,7 +23,7 @@ Revisa nuestra lista de juegos compatibles y elige tu favorito:
 | [7 Days to Die](LINK_A_CONFIGURACION)  | Avanzada       |
 | [Project Zomboid](LINK_A_CONFIGURACION)| Avanzada       |
 
-👉 [Consulta la lista completa de juegos](#).
+👉 [Consulta la lista completa de juegos](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Cat%C3%A1logo-de-Juegos).
 
 ### 💻 VPS
 
