@@ -20,7 +20,9 @@ Este catálogo ofrece una variedad de VPS y servicios asociados. Haz clic en el 
 | [CentOS 15](#)                | Sistema operativo derivado de Red Hat Enterprise Linux.                  |
 | [Windows 98](#)               | Versión clásica del sistema operativo de Microsoft.                      |
 | [Kali](#)                     | Distribución de Linux enfocada en pruebas de penetración.                |
-| [Troubleshooting Shell](#)    | Entorno especializado para resolución de problemas y análisis.          |
+
+> [!CAUTION]
+> El despliegue de los sistemas operativos listados es el mismo para todos. Es posible cambiar entre ellos en cualquier momento, por lo que la documentación se agrupará para evitar redundancias.
 
 ### **Bases de Datos**
 | Sistema de Bases de Datos     | Descripción                                                              |
