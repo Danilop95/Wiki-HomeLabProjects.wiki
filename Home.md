@@ -1,23 +1,36 @@
 # Bienvenido a la Wiki de HomeLabProjects
 
-¡Hola! Si estás buscando cómo sacarle el máximo partido a tus servidores de juegos, has llegado al lugar correcto. Aquí encontrarás una guía paso a paso para acceder, configurar y administrar tus servidores, para que tu experiencia de juego sea lo más fluida posible. 
+¡Hola! Aquí podrás encontrar todo lo que necesitas para configurar y gestionar tanto servidores de videojuegos como VPS. Esta wiki está llena de guías y recursos para que puedas sacar el máximo provecho a tus servidores.
 
 ## Empezando
 
-Antes que nada, asegúrate de visitar nuestro [panel de control](http://panel.homelabprojects.uk) para obtener una visión general del estado de tus servidores, estadísticas y herramientas de administración.
+Para empezar, te recomendamos visitar nuestro [panel de control](http://panel.homelabprojects.uk) donde podrás monitorear el estado de tus servidores, ver estadísticas detalladas y acceder a las herramientas de administración.
 
-## Selección de Juegos de Servidor
+## Selección de Servicios
 
-Echa un vistazo a nuestra lista de juegos disponibles y selecciona tu favorito para comenzar a configurar tu servidor:
+### Servidores de Videojuegos
 
-| Juego                                  | Dificultad de Configuración |
-|----------------------------------------|-----------------------------|
-| [Minecraft](LINK_A_CONFIGURACION)      | Fácil                       |
+Explora nuestra lista de juegos compatibles y selecciona el que más te interese:
+
+| Juego                                   | Dificultad de Configuración |
+|-----------------------------------------|-----------------------------|
+| [Minecraft Java](LINK_A_CONFIGURACION) | Fácil                       |
+| [GTA-V (FiveM)](LINK_A_CONFIGURACION)  | Moderada                    |
 | [Rust](LINK_A_CONFIGURACION)           | Moderada                    |
-| [ARK: Survival Evolved](LINK_A_CONFIGURACION) | Avanzada             |
-| [Unturned](LINK_A_CONFIGURACION)       | Fácil                       |
-| [Assetto Corsa](LINK_A_CONFIGURACION)  | Moderada                    |
-| [Project Zomboid](Project_Zomboid)| Avanzada                    |
+| [7 Days to Die](LINK_A_CONFIGURACION)  | Avanzada                    |
+| [Project Zomboid](LINK_A_CONFIGURACION)| Avanzada                    |
 
+Visita la [lista completa](#) para ver todos los juegos disponibles y sus configuraciones detalladas.
 
-Para más información sobre cada juego y detalles específicos de configuración del servidor
+### VPS
+
+Si buscas más flexibilidad y control, nuestras VPS ofrecen lo necesario para implementar diversos servicios:
+
+| Uso                          | Dificultad de Configuración |
+|------------------------------|-----------------------------|
+| [Sitios Web](LINK_A_CONFIGURACION) | Fácil                       |
+| [Bases de Datos](LINK_A_CONFIGURACION) | Moderada                    |
+| [Aplicaciones Personalizadas](LINK_A_CONFIGURACION) | Avanzada                    |
+
+Para ver más usos y cómo configurar cada uno, consulta la [guía completa de VPS](#).
+
