@@ -106,6 +106,12 @@ qemu-img resize diskname.qcow2 +50G
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/274c9917-6e40-4eb5-a55b-a1ffb66c180c)
 
 
+Verificar el espacio utilizado dentro de la imagen: Puedes usar el comando du para obtener el espacio utilizado dentro de la imagen. Ejecuta lo siguiente:
+```
+du -h ubuntu-22.qcow2
+```
+Esto te mostrará el espacio real utilizado en la imagen.
+
 Asegúrate de reemplazar `diskname` con el nombre real de tu disco y ajustar `+50G` al tamaño que necesites.
 Para ver el nombre de los discos puedes ir a la pestaña "Files" y ver los nombres.
 
