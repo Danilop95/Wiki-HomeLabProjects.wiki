@@ -1,4 +1,4 @@
-# Documentación C# Documentación Completa para Servidores de Factorio
+# Documentación Servidores de Factorio
 
 ## Índice
 
