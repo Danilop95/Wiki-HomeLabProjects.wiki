@@ -3,7 +3,7 @@
 
 ## Índice
 
--   [Configuración del Servidor](https://chatgpt.com/c/8c53c423-ba4f-4ef1-a4dd-e530aa63234b#configuraci%C3%B3n-del-servidor)
+-   [Configuración del Servidor](#Configuración-del-Servidor)
 -   [Lista de Mapas](https://chatgpt.com/c/8c53c423-ba4f-4ef1-a4dd-e530aa63234b#lista-de-mapas)
 -   [Cómo Añadir Mods](https://chatgpt.com/c/8c53c423-ba4f-4ef1-a4dd-e530aa63234b#c%C3%B3mo-a%C3%B1adir-mods)
 -   [Consejos Adicionales](https://chatgpt.com/c/8c53c423-ba4f-4ef1-a4dd-e530aa63234b#consejos-adicionales)
