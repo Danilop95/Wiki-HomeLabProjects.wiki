@@ -1,34 +1,45 @@
-# Documentación para Servidores de Satisfactory
+# Documentación para Servidores de Left 4 Dead
+
+## Índice
+
+-   [Configuración del Servidor](#Configuración-del-Servidor)
+-   [Mapas Disponibles](#Mapas-Disponibles)
+-   [Cómo Conectarse al Servidor](#Cómo-Conectarse-al-Servidor)
+-   [Consejos Adicionales](#Consejos-Adicionales)
 
 ## Configuración del Servidor
 
-| Opción                                   | Descripción                                                                                                            | Valores Permitidos                     |
-|------------------------------------------|------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-| **Server Query Port (Required)**         | Puerto que los clientes utilizarán para conectarse al lobby (no al mundo del juego).                                  | Rango: 1024 a 65536                    |
-| **Beacon Port (Required)**               | Puerto para que los clientes se comuniquen con el servidor sin una conexión de juego normal.                          | Rango: 1024 a 65536                    |
-| **Actualizaciones Automáticas**          | Verifica rápidamente si hay actualizaciones del servidor al iniciarse y las aplica si es necesario.                    | `1` para habilitar, `0` para deshabilitar |
-| **Validar Archivos del Servidor (Reparación)** | Valida todos los archivos del servidor cuando las actualizaciones automáticas están habilitadas.                  | `true` para habilitar, dejar vacío o `false` para deshabilitar |
-| **Intervalo de Guardado Automático**     | Frecuencia con la que el servidor genera un nuevo guardado automático.                                                   | Mínimo: 1                                |
-| **Número de Guardados Automáticos Rotativos** | Número de guardados automáticos de sesión que el servidor mantendrá antes de eliminar el más antiguo.                | Mínimo: 0                                |
-| **Subir Informes de Errores**            | Determina si el servidor debe subir informes de errores para ayudar a identificar problemas para futuros parches.    | `true` o `false`                        |
-| **Desactivar Eventos Estacionales**      | Desactiva los eventos estacionales activos.                                                                             | `true` o `false`                        |
-| **[Experimental] Max Players**           | Cantidad máxima de jugadores permitidos en el servidor.                                                                 | Mínimo: 1                                |
-| **[Avanzado] Tiempo de Espera de Conexión Inicial del Cliente** | Tiempo en segundos para esperar que se establezca una nueva conexión de cliente.                                         | Mínimo: 1                                |
-| **[Avanzado] Tiempo de Espera de Conexión Establecida del Cliente** | Tiempo en segundos para esperar antes de considerar que una conexión de cliente establecida ha agotado el tiempo.    | Mínimo: 1                                |
-| **[Avanzado] Calidad de Red**           | Configuración de red para el servidor de juego.                                                                         | `0` (Baja), `1` (Media), `2` (Alta), `3` (Ultra) |
-| **[Avanzado] Nombre de la Rama**        | Rama beta para instalar o cambiar. Requiere reinstalación para cambiar.                                                 | `public`, `experimental`, o dejar vacío   |
-| **[Avanzado] ID de la Aplicación del Servidor Dedicado de Satisfactory** | ID de la aplicación de Steam utilizada para la instalación y actualizaciones.                                           | Mínimo: 1                                |
+### Variables de Servicio
 
-## Configuraciones Adicionales
+| Opción       | Descripción                                                      |
+|--------------|------------------------------------------------------------------|
+| **Game ID**  | ID del juego para descargar y ejecutar usando SRCDS. ID: `222840` |
+| **Default Map** | Mapa predeterminado usado al iniciar el servidor.               |
 
-- **Actualizaciones Automáticas:** Configura esta opción en `1` para habilitar las actualizaciones automáticas al iniciar el servidor.
+## Mapas Disponibles
 
-- **Validar Archivos del Servidor:** Puedes habilitar esta opción ingresando `true` en `{{VALIDATE}}`. Ten en cuenta que aumentará el tiempo de inicio del servidor.
+Los mapas en Left 4 Dead incluyen varias campañas que están segmentadas en múltiples niveles. Lista completa:
 
-- **Subir Informes de Errores:** Establece esta opción en `true` para ayudar a los desarrolladores a identificar problemas.
+| Mapa                            | Descripción                                          |
+|---------------------------------|------------------------------------------------------|
+| **l4d_hospital01_apartment**    | El inicio en un complejo de apartamentos.            |
+| **l4d_hospital02_subway**       | Escapada a través de un metro infestado.             |
+| **l4d_hospital03_sewers**       | Supervivencia en las alcantarillas.                  |
+| **l4d_hospital04_interior**     | Batalla dentro de las instalaciones de un hospital.  |
+| **l4d_hospital05_rooftop**      | Confrontación final en la azotea del hospital.       |
+| **l4d_airport01_greenhouse**    | Aventura comienza en un invernadero del aeropuerto.  |
+| **l4d_airport02_offices**       | Lucha a través de las oficinas del aeropuerto.       |
+| **l4d_airport03_garage**        | Combate en el estacionamiento del aeropuerto.        |
+| **l4d_airport04_terminal**      | Enfrentamiento en el terminal del aeropuerto.        |
+| **l4d_airport05_runway**        | Escape final a lo largo de la pista de aterrizaje.   |
+
+## Cómo Conectarse al Servidor
+
+Para conectarte a un servidor de Left 4 Dead, sigue estas instrucciones:
+
+-   Ve a [Añadir un Servidor por IP en Steam](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/A%C3%B1adir-un-Servidor-por-IP-en-Steam).
 
 ## Consejos Adicionales
 
-- **Actualizaciones:** Mantén el servidor actualizado para aprovechar las últimas mejoras y correcciones de seguridad.
-- **Seguridad:** Implementa medidas de seguridad sólidas para proteger el servidor contra accesos no autorizados.
-
+-   **Actualizaciones:** Asegúrate de mantener tu servidor actualizado para aprovechar las últimas mejoras y correcciones de seguridad.
+-   **Seguridad:** Implementa medidas de seguridad robustas para proteger tu servidor de accesos no autorizados.
