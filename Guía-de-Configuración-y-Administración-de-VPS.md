@@ -105,12 +105,17 @@ qemu-img resize diskname.qcow2 +50G
 
 ![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/274c9917-6e40-4eb5-a55b-a1ffb66c180c)
 
+**Arranque:** Una vez que el disco ha sido redimensionado, procede a arrancar el sistema. Este paso típicamente implica salir de la consola de solución de problemas y continuar el proceso de arranque o reiniciar la máquina.
+ 
+**Expansión de la Partición y del Sistema de Archivos:** Después de que el sistema ha arrancado, sigue estos pasos para expandir las particiones y el sistema de archivos:
+    
+    -   Utiliza `growpart` para extender la partición. Aquí expandes la primera partición en el disco `/dev/sda`:
+    
+        `growpart /dev/sda 1` 
+        
+    -   Redimensiona el sistema de archivos usando `resize2fs` para la partición extendida `/dev/sda1`:
 
-Verificar el espacio utilizado dentro de la imagen: Puedes usar el comando du para obtener el espacio utilizado dentro de la imagen. Ejecuta lo siguiente:
-```
-du -h ubuntu-22.qcow2
-```
-Esto te mostrará el espacio real utilizado en la imagen.
+        `resize2fs /dev/sda1`
 
 Asegúrate de reemplazar `diskname` con el nombre real de tu disco y ajustar `+50G` al tamaño que necesites.
 Para ver el nombre de los discos puedes ir a la pestaña "Files" y ver los nombres.
@@ -124,15 +129,17 @@ Una vez que el disco haya sido redimensionado, inicia el sistema para que los ca
 
 ### Expansión de Partición y Sistema de Archivos
 
+![image](https://github.com/Danilop95/Wiki-HomeLabProjects/assets/59531081/e659f93b-d38f-4c09-867e-746e081311d0)
+
 Después de arrancar, sigue estos pasos para expandir las particiones y el sistema de archivos:
 
-1.  Usa `growpart` para extender la partición:
+Usa `growpart` para extender la partición:
    
     `growpart /dev/sda 1` 
     
     Asegúrate de especificar el disco y la partición correcta (`/dev/sda 1` es solo un ejemplo).
     
-2.  Redimensiona el sistema de archivos con `resize2fs`:
+Redimensiona el sistema de archivos con `resize2fs`:
     
     `resize2fs /dev/sda1` 
     
