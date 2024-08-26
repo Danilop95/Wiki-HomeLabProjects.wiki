@@ -1,36 +1,54 @@
 # Documentación de BeamNG.drive
 
+## Índice
+
+1. [Introducción](#introducción)
+2. [BeamMP Servers](#beammp-servers)
+3. [Variables de Configuración de Servidores BeamMP](#variables-de-configuración-de-servidores-beammp)
+   - [Explicación de Variables](#explicación-de-variables)
+   - [Cómo Obtener la Clave de Autenticación](#cómo-obtener-la-clave-de-autenticación)
+4. [Mapas Disponibles](#mapas-disponibles)
+   - [Lista de Mapas](#lista-de-mapas)
+---
+
 ## Introducción
 
-BeamNG.drive es un simulador de vehículos en un mundo abierto que ofrece una experiencia realista de conducción y física de vehículos. Para maximizar la experiencia de juego, puedes configurar y administrar diferentes tipos de servidores para jugar con amigos u otros jugadores en línea. A continuación, se detallan los tipos de servidores disponibles para BeamNG.drive.
-
-## Tipos de Servidores
+**BeamNG.drive** es un simulador de vehículos en un mundo abierto que ofrece una experiencia realista de conducción y física de vehículos. Para maximizar la experiencia de juego, puedes configurar y administrar diferentes tipos de servidores para jugar con amigos u otros jugadores en línea.
 
 ### BeamMP Servers
 
-Los servidores BeamMP ofrecen opciones avanzadas de configuración para crear entornos de juego personalizados y mejorar la experiencia multijugador en BeamNG.drive. A continuación, se enumeran las variables de servicio disponibles para configurar un servidor BeamMP:
+![image](https://github.com/user-attachments/assets/b555e73e-0815-406d-89fb-b4c417a7a371)
 
-| Variable | Descripción | Valores Permitidos |
-|----------|-------------|--------------------|
-| **Server Name** | El nombre de tu servidor. Esto es lo que aparece en la lista de servidores. | Máximo 128 caracteres |
-| **Server Description** | Establece la descripción del servidor. | Máximo 128 caracteres |
-| **BeamMP Server Version** | La versión del servidor BeamMP que se instalará. | `latest` o versiones específicas (ejemplo: v3.1.0) |
-| **Authentication Key** | La clave de autenticación para tu servidor. | Máximo 64 caracteres |
-| **Max Players** | El número máximo de jugadores permitidos en el servidor. | Entre 1 y 100 |
-| **Private** | ¿Debería ser el servidor privado? | `true` o `false` |
-| **Max Cars** | El número máximo de autos permitidos por jugador. | Entre 1 y 10 |
-| **Map** | El mapa para tu servidor. | Ver lista de mapas disponibles |
-| **Chat logging** | Habilitar el registro de chat por el servidor. | `true` o `false` |
-| **Match** | El tipo de emparejamiento para el servidor. | `Server-debian` o `Server-linux` |
 
-### KissMP Server
+Los **servidores BeamMP** ofrecen opciones avanzadas de configuración para crear entornos de juego personalizados y mejorar la experiencia multijugador en BeamNG.drive. Estos servidores permiten ajustar diversas variables para adaptarse a las necesidades y preferencias de los jugadores.
 
-KissMP es otro tipo de servidor para BeamNG.drive, pero no tiene variables de servicio específicas documentadas aquí.
+## Variables de Configuración de Servidores BeamMP
 
-## Configuración de Servidores
+A continuación, se detallan las variables de servicio disponibles para configurar un servidor BeamMP:
 
-Para configurar un servidor BeamMP, utiliza las variables de servicio mencionadas anteriormente según tus preferencias y requisitos específicos del servidor.
+| Variable                 | Descripción                                                                                          | Valores Permitidos                                |
+|--------------------------|------------------------------------------------------------------------------------------------------|---------------------------------------------------|
+| **Server Name**          | El nombre de tu servidor. Esto es lo que aparece en la lista de servidores.                           | Máximo 128 caracteres                              |
+| **Server Description**   | Establece la descripción del servidor.                                                               | Máximo 128 caracteres                              |
+| **BeamMP Server Version**| La versión del servidor BeamMP que se instalará.                                                     | `latest` o versiones específicas (ejemplo: v3.1.0) |
+| **Authentication Key**   | La clave de autenticación para tu servidor.                                                          | Máximo 64 caracteres                               |
+| **Max Players**          | El número máximo de jugadores permitidos en el servidor.                                             | Entre 1 y 100                                      |
+| **Private**              | ¿Debería ser el servidor privado?                                                                    | `true` o `false`                                   |
+| **Max Cars**             | El número máximo de autos permitidos por jugador.                                                    | Entre 1 y 10                                       |
+| **Map**                  | El mapa para tu servidor.                                                                            | [Consulta la lista de mapas disponibles](#lista-de-mapas)                     |
+| **Chat logging**         | Habilitar el registro de chat por el servidor.                                                       | `true` o `false`                                   |
+| **Match**                | El tipo de emparejamiento para el servidor.                                                          | `Server-debian` o `Server-linux`                   |
 
+
+### Cómo Obtener la Clave de Autenticación
+
+La **Authentication Key** es una clave única necesaria para la autenticación del servidor en BeamMP. Sigue estos pasos para obtener tu clave de autenticación:
+
+1. Visita el sitio oficial de BeamMP [aquí](https://beammp.com/).
+2. Crea una cuenta o inicia sesión si ya tienes una.
+3. Navega a la sección de configuración del servidor.
+4. Genera una nueva clave de autenticación desde el panel de usuario.
+5. Copia la clave generada y pégala en el archivo de configuración de tu servidor bajo la variable **Authentication Key**.
 
 ## Mapas Disponibles
 
@@ -51,6 +69,3 @@ A continuación se muestra una tabla con los mapas disponibles para tu servidor 
 | **west_coast_usa**    | Un extenso mapa urbano y suburbano basado en la costa oeste de Estados Unidos, con autopistas y calles de la ciudad.                          | `/levels/west_coast_usa/info.json`         | ![image](https://github.com/user-attachments/assets/32eaf776-26aa-411a-967d-2f89c5e51fcb) |
 | **driver_training**   | Un mapa diseñado para la práctica de habilidades de conducción, con diversos escenarios de entrenamiento.                                     | `/levels/driver_training/info.json`        | ![Driver Training](URL_IMAGEN_DRIVER_TRAINING) |
 | **derby**             | Un estadio de derbi de demolición, ideal para competiciones destructivas y pruebas de choque.                                                 | `/levels/derby/info.json`                  | ![Derby](URL_IMAGEN_DERBY) |
-
-
-
