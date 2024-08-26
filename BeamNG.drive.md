@@ -31,24 +31,26 @@ KissMP es otro tipo de servidor para BeamNG.drive, pero no tiene variables de se
 
 Para configurar un servidor BeamMP, utiliza las variables de servicio mencionadas anteriormente según tus preferencias y requisitos específicos del servidor.
 
+
 ## Mapas Disponibles
 
-Los mapas disponibles para tu servidor BeamMP incluyen:
+A continuación se muestra una tabla con los mapas disponibles para tu servidor BeamMP. Cada mapa tiene una breve descripción y una ruta de archivo correspondiente para su configuración en el servidor.
 
-- gridmap_v2
-- automation_test_track
-- east_coast_usa
-- hirochi_raceway
-- italy
-- jungle_rock_island
-- industrial
-- small_island
-- smallgrid
-- utah
-- west_coast_usa
-- driver_training
-- derby
+| Mapa                  | Descripción                                                                                                                                 | Ruta del archivo                           | Imagen del Mapa |
+|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-----------------|
+| **gridmap_v2**        | Un mapa básico y abierto diseñado para pruebas generales y experimentación con físicas de vehículos.                                         | `/levels/gridmap/info.json`                | ![image](https://github.com/user-attachments/assets/a33854c9-f8bc-4352-bfe5-b9e1e38d5193) |
+| **automation_test_track** | Un circuito de pruebas detallado, ideal para probar el rendimiento y la maniobrabilidad de los vehículos.                                | `/levels/automation_test_track/info.json`   | ![image](https://github.com/user-attachments/assets/b364b969-5ed0-439e-82db-39fe42c667bd) |
+| **east_coast_usa**    | Un mapa que representa un pequeño pueblo y áreas rurales del este de Estados Unidos, con una mezcla de carreteras pavimentadas y caminos de tierra. | `/levels/east_coast_usa/info.json`         | ![image](https://github.com/user-attachments/assets/7f663821-08a3-4c00-8d6d-2ce5e96f40c4) |
+| **hirochi_raceway**   | Un circuito de carreras profesional con varias configuraciones de pista, ideal para carreras competitivas.                                   | `/levels/hirochi_raceway/info.json`        | ![image](https://github.com/user-attachments/assets/fe043615-cc68-4251-ad15-3392de4ab55f) |
+| **italy**             | Un mapa extenso que representa una región costera italiana con carreteras sinuosas y pueblos pintorescos.                                     | `/levels/italy/info.json`                  | ![image](https://github.com/user-attachments/assets/ec1b12c0-763b-406f-8e1e-ff8625110119) |
+| **jungle_rock_island**| Una isla tropical con caminos desafiantes y terrenos variados, perfecta para conducción todoterreno.                                          | `/levels/jungle_rock_island/info.json`     | ![image](https://github.com/user-attachments/assets/296519ed-c786-4528-bb7f-dbd2d82a33d1) |
+| **industrial**        | Un entorno industrial con fábricas, almacenes y obstáculos, ideal para pruebas de vehículos industriales o maniobras de precisión.            | `/levels/industrial/info.json`             | ![image](https://github.com/user-attachments/assets/06182110-113f-4738-a211-93cc4861e111) |
+| **small_island**      | Una pequeña isla con carreteras estrechas y paisajes pintorescos, adecuada para conducción casual o carreras cortas.                          | `/levels/small_island/info.json`           | ![image](https://github.com/user-attachments/assets/3a03376c-adce-4197-83d1-2747b6cabe54) |
+| **smallgrid**         | Un mapa de prueba simple, ideal para configuraciones rápidas y pruebas de físicas de vehículos.                                               | `/levels/smallgrid/info.json`              | ![image](https://github.com/user-attachments/assets/e2ebd3a8-a238-498e-94e9-0e5ef42ac2ab) |
+| **utah**              | Un mapa basado en los paisajes desérticos de Utah, con cañones, carreteras de montaña y senderos todoterreno.                                 | `/levels/utah/info.json`                   | ![Utah](URL_IMAGEN_UTAH) |
+| **west_coast_usa**    | Un extenso mapa urbano y suburbano basado en la costa oeste de Estados Unidos, con autopistas y calles de la ciudad.                          | `/levels/west_coast_usa/info.json`         | ![image](https://github.com/user-attachments/assets/32eaf776-26aa-411a-967d-2f89c5e51fcb) |
+| **driver_training**   | Un mapa diseñado para la práctica de habilidades de conducción, con diversos escenarios de entrenamiento.                                     | `/levels/driver_training/info.json`        | ![Driver Training](URL_IMAGEN_DRIVER_TRAINING) |
+| **derby**             | Un estadio de derbi de demolición, ideal para competiciones destructivas y pruebas de choque.                                                 | `/levels/derby/info.json`                  | ![Derby](URL_IMAGEN_DERBY) |
 
-Selecciona el mapa que mejor se adapte a tu estilo de juego y preferencias de los jugadores.
 
-Esta documentación te proporciona la información necesaria para configurar y administrar servidores BeamNG.drive para una experiencia de juego personalizada y emocionante. ¡Disfruta del viaje en BeamNG.drive!
+
