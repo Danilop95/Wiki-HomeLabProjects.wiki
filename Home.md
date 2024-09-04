@@ -13,41 +13,24 @@ Para comenzar, visita nuestro [panel de control](http://panel.homelabprojects.uk
 
 ### 🎮 Servidores de Videojuegos
 
-Revisa nuestra lista de juegos compatibles y elige tu favorito:
+Revisa nuestra lista completa de juegos compatibles y elige tu favorito haciendo clic en el botón a continuación:
 
-| 🎲 Juego                               | 🛠️ Dificultad |
-|--------------------------------|------------|
-| [Minecraft Java](#)            | Fácil      |
-| [Minecraft Bedrock](#)         | Fácil      |
-| [GTA-V (FiveM)](#)             | Moderada   |
-| [GTA-SA (SAMP)](#)             | Fácil      |
-| [Rust](#)                      | Moderada   |
-| [7 Days to Die](#)             | Moderada   |
-| [Ark: Survival Evolved](#)     | Moderada   |
-
-👉 [Consulta la lista completa de juegos](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Cat%C3%A1logo-de-Juegos).
+👉 [Consulta la lista completa de juegos](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Cat%C3%A1logo-de-Juegos)
 
 ### 💻 VPS
 
-Si buscas más control, nuestras VPS ofrecen la flexibilidad para implementar diferentes servicios:
+Si buscas más control, nuestras VPS ofrecen la flexibilidad para implementar diferentes servicios. Haz clic en el botón a continuación para ver todos los detalles:
 
-| 🛠️ Uso                                  |
-|------------------------------------------|
-| [Sitios Web](LINK_A_CONFIGURACION)      |
-| [WordPress Hosting](LINK_A_CONFIGURACION) |
-| [Bases de Datos](LINK_A_CONFIGURACION)  |
-| [Aplicaciones Personalizadas](LINK_A_CONFIGURACION) |
+👉 [Revisa la guía completa de VPS](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Cat%C3%A1logo-de-VPS)
 
 ### 🖥️ Sistemas Operativos Compatibles
 
-Aquí hay una lista de los sistemas operativos compatibles que puedes desplegar:
+Consulta nuestra guía sobre los sistemas operativos compatibles que puedes desplegar en nuestras VPS. Haz clic en el botón a continuación para más información:
 
-| Sistema Operativo             | Descripción                                                              |
-|-------------------------------|--------------------------------------------------------------------------|
-| [Ubuntu 22.04](#)             | Versión LTS más reciente de Ubuntu.                                      |
-| [Debian 12](#)                | Una de las versiones más recientes y estables de Debian.                 |
-| [CentOS 15](#)                | Sistema operativo derivado de Red Hat Enterprise Linux.                  |
-| [Alpine](#)                   | Sistema operativo liviano basado en musl libc y busybox.                 |
-| [Kali](#)                     | Distribución de Linux enfocada en pruebas de penetración.                |
+👉 [Guía de Configuración y Administración de VPS](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Gu%C3%ADa-de-Configuraci%C3%B3n-y-Administraci%C3%B3n-de-VPS)
 
-👉 [Revisa la guía completa de VPS](#).
+### 🔒 Seguridad y Backups
+
+Para mantener tus servidores seguros y realizar copias de seguridad, revisa nuestras guías detalladas. Haz clic en el botón a continuación para aprender más:
+
+👉 [Guía de Seguridad y Backups](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Seguridad-y-Backups)
