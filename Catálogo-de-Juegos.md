@@ -1,8 +1,12 @@
+### Usa CTRL + F para buscar
+
+
 | Juego                                          | Descripción                                                                                           | Dificultad |
 |------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------|
 | [7 Days to Die](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/7-Days-to-Die) | Juego de supervivencia en un mundo postapocalíptico lleno de zombis.                                   | Moderada   |
 | [Ark: Survival Evolved](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Ark:-Survival-Evolved) | Juego de supervivencia en un mundo abierto lleno de dinosaurios.                                       | Moderada   |
 | [Arma 3](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Arma-3) | Experimenta combates realistas en un sandbox militar masivo.                                           | Moderada   |
+| [Assetto Corsa](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Assetto-Corsa) | Simulador de carreras con énfasis en la física realista y personalización extensiva de vehículos y pistas. | Moderada   |
 | [Astroneer](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Astroneer) | Explora y remodela mundos lejanos en este juego de minería.                                            | Moderada   |
 | [BeamNG.drive](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/BeamNG.drive) | Simulación de vehículos en un mundo abierto.                                                           | Moderada   |
 | [Conan Exiles](https://github.com/Danilop95/Wiki-HomeLabProjects/wiki/Conan-Exiles) | Juego de supervivencia en las tierras de Conan el Bárbaro.                                             | Moderada   |
