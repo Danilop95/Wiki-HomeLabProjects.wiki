@@ -1,178 +1,77 @@
-# Guía para Configurar el Servidor de Assetto Corsa
+### Guía para Configurar los Puertos en Assetto Server Manager a través del Panel de HomelabProjects
 
-Bienvenido a la guía completa de configuración del servidor de Assetto Corsa utilizando el panel **Panel.Homelabprojects.uk**. Esta guía te enseñará cómo editar los archivos de configuración (`server_cfg.ini`), añadir coches y pistas, subir mods personalizados y personalizar completamente tu servidor para una experiencia de simulación de carreras óptima.
+Esta guía te ayudará a comprender cómo configurar y gestionar los puertos de tu servidor de Assetto Corsa utilizando el Panel de HomelabProjects, así como cómo acceder y modificar la configuración desde la interfaz web de Assetto Server Manager.
 
-## Índice
+#### **Paso 1: Ver Puertos Asignados al Servidor**
 
-1. [Acceso a la Configuración del Servidor](#acceso-a-la-configuración-del-servidor)
-2. [Editar el Archivo `server_cfg.ini`](#editar-el-archivo-server_cfg.ini)
-   - [Configuraciones Básicas](#configuraciones-básicas)
-   - [Sesiones de Carrera](#sesiones-de-carrera)
-   - [Pistas](#pistas)
-   - [Coches](#coches)
-3. [Tablas de Pistas y Coches](#tablas-de-pistas-y-coches)
-   - [Lista Completa de Pistas (Vanilla)](#lista-completa-de-pistas-vanilla)
-   - [Lista Completa de Coches (Vanilla)](#lista-completa-de-coches-vanilla)
-4. [Cómo Subir Pistas y Coches Personalizados](#cómo-subir-pistas-y-coches-personalizados)
-   - [Subir Pistas](#subir-pistas)
-   - [Subir Coches](#subir-coches)
-5. [Consejos y Trucos Adicionales](#consejos-y-trucos-adicionales)
+1. **Accede al Panel de HomelabProjects**:
+   - Inicia sesión en tu panel de control de HomelabProjects.
 
-## Acceso a la Configuración del Servidor
+2. **Navega a la Pestaña de Red**:
+   - Una vez dentro del panel, haz clic en la pestaña **Network**.
 
-Para comenzar, accede a tu servidor de Assetto Corsa a través de tu panel **Panel.Homelabprojects.uk**:
+   ![image](https://github.com/user-attachments/assets/bf1c1c0f-68dc-447d-91f5-d0b75de25ea4)
 
-1. Inicia sesión en [Panel.Homelabprojects.uk](https://Panel.Homelabprojects.uk).
-2. Selecciona tu servidor de Assetto Corsa de la lista de servidores disponibles.
-3. Navega a la sección `Archivos` en el menú lateral izquierdo.
-4. Encuentra y selecciona el archivo `server_cfg.ini` en la carpeta `/home/container/cfg/`.
+3. **Visualiza los Puertos Asignados**:
+   - Verás tres entradas principales para los puertos:
+     - **Primary Port** (Puerto Principal): Generalmente es el puerto UDP y TCP utilizado por el servidor de Assetto Corsa para las conexiones del juego. Por ejemplo, `27000`.
+     - **Secondary Ports**: Pueden incluir puertos para HTTP o administración de plugins. Ejemplos: `27004` y `27007`.
 
-## Editar el Archivo `server_cfg.ini`
+   Es fundamental que el puerto marcado como **Primary** sea el utilizado por el juego para conexiones UDP y TCP.
 
-El archivo `server_cfg.ini` es crucial para configurar tu servidor de Assetto Corsa. A continuación, se detallan las secciones y configuraciones más comunes que puedes ajustar.
+#### **Paso 2: Configurar los Puertos en el Archivo de Configuración**
 
-### Configuraciones Básicas
+1. **Accede a los Archivos de Configuración**:
+   - Ve a la pestaña **Files** en el panel de HomelabProjects.
+   - Localiza y abre el archivo `config.yml` en el directorio `/home/container/`.
 
-Estas son las configuraciones principales que determinan el comportamiento básico del servidor:
+   ![image](https://github.com/user-attachments/assets/6548b9ab-3afa-4371-9d8d-e735e9d5a534)
 
-| Configuración           | Descripción                                                                                            | Ejemplo            |
-|-------------------------|--------------------------------------------------------------------------------------------------------|--------------------|
-| `NAME`                  | Nombre del servidor que aparece en la lista pública de servidores.                                      | `HomeLabServer`    |
-| `CARS`                  | Lista de coches permitidos en el servidor, separados por comas.                                         | `bmw_m3_e30`       |
-| `CONFIG_TRACK`          | Configuración personalizada de la pista (si aplica).                                                    | `spa_config`       |
-| `TRACK`                 | Pista en la que se correrá.                                                                             | `spa`              |
-| `SUN_ANGLE`             | Ángulo del sol en la simulación, afectando la iluminación.                                              | `48`               |
-| `PASSWORD`              | Contraseña para que los jugadores se unan al servidor (opcional).                                        | `1234`             |
-| `ADMIN_PASSWORD`        | Contraseña para los administradores del servidor, necesaria para comandos especiales.                   | `admin123`         |
-| `UDP_PORT`              | Puerto UDP utilizado para el servidor.                                                                  | `27001`            |
-| `TCP_PORT`              | Puerto TCP utilizado para el servidor.                                                                  | `27001`            |
-| `HTTP_PORT`             | Puerto HTTP utilizado para la interfaz web del servidor.                                                | `27002`            |
-| `MAX_CLIENTS`           | Número máximo de jugadores permitidos en el servidor.                                                   | `18`               |
-| `LOOP_MODE`             | Si está activado, el servidor repetirá las sesiones automáticamente.                                    | `1` (Activado)     |
+2. **Editar el Puerto de la Web (HTTP)**:
+   - Busca la sección de configuración de HTTP:
+   ```yaml
+   http:
+     hostname: 0.0.0.0:27007
+     session_key: RANDOMLY_GENERATE_THIS
+   ```
+   - El valor `hostname: 0.0.0.0:27007` indica el puerto que utiliza el servidor web para la administración del servidor. Puedes cambiar el puerto (`27007` en este ejemplo) al puerto asignado que prefieras, siempre y cuando esté abierto en el firewall del servidor.
 
-### Sesiones de Carrera
+3. **Guardar Cambios y Reiniciar el Servidor**:
+   - Después de realizar cambios en `config.yml`, guarda el archivo.
+   - Es necesario reiniciar el Assetto Server Manager para que los cambios tengan efecto. Puedes hacerlo desde la consola del panel o utilizando el comando de reinicio.
 
-Puedes configurar diferentes tipos de sesiones (Práctica, Clasificación, Carrera) en tu servidor. Cada sesión tiene su propia configuración:
+#### **Paso 3: Acceder y Gestionar el Servidor desde Assetto Server Manager**
 
-```ini
-[PRACTICE]
-NAME=Practice Session
-TIME=10
-IS_OPEN=1
+1. **Accede a la Interfaz de Assetto Server Manager**:
+   - Abre un navegador web y dirígete a `http://89.44.21.21:27007/server-options`. Este es el puerto HTTP configurado en `config.yml`.
 
-[QUALIFY]
-NAME=Qualifying Session
-TIME=10
-IS_OPEN=1
+  ![image](https://github.com/user-attachments/assets/23139e90-9b29-41fb-8b93-604f84ea651c)
 
-[RACE]
-NAME=Race Session
-LAPS=5
-WAIT_TIME=60
-IS_OPEN=1
-```
+2. **Inicio de Sesión**:
+   - Utiliza el nombre de usuario y la contraseña por defecto para iniciar sesión:
+     - **Username**: `admin`
+     - **Password**: `servermanager`
 
-- **NAME**: Nombre de la sesión.
-- **TIME**: Duración de la sesión en minutos.
-- **LAPS**: Número de vueltas para la carrera.
-- **WAIT_TIME**: Tiempo de espera antes de que comience la carrera.
-- **IS_OPEN**: Determina si la sesión está abierta o cerrada.
+3. **Modificar Configuración del Servidor**:
 
-### Pistas
+![image](https://github.com/user-attachments/assets/8894e5b9-5e72-4674-8df7-ddc4033314ed)
 
-La configuración de las pistas se realiza en la sección `[SERVER]` del archivo `server_cfg.ini`. Para cambiar la pista, actualiza la línea `TRACK` con el nombre de la pista deseada.
+![image](https://github.com/user-attachments/assets/89817fe0-8fc3-4364-ade8-4bdfb31ef0ab)
 
-### Coches
+![image](https://github.com/user-attachments/assets/efad3d15-10b9-4010-b2d5-d6f2a70965e8)
 
-Para añadir coches, edita la línea `CARS` en la sección `[SERVER]`. Puedes incluir varios coches separados por comas. Asegúrate de que los coches estén instalados en el servidor.
+   - Una vez dentro, puedes ajustar las configuraciones del servidor, como el nombre del servidor, contraseñas, puertos, y otras opciones.
+   - **Opciones de Puertos**:
+     - **UDP Port**: Asegúrate de que el puerto UDP esté correctamente configurado para las conexiones del juego. Por ejemplo, `27000`.
+     - **TCP Port**: Generalmente, este debería ser el mismo puerto que el UDP para las conexiones del juego. Por ejemplo, `27000`.
+     - **HTTP Port**: Este es el puerto para la administración web. Asegúrate de que coincida con el puerto configurado en `config.yml`.
 
-## Tablas de Pistas y Coches
+   Estos ajustes se aplicarán globalmente a todas las configuraciones de carrera iniciadas por el Assetto Server Manager.
 
-Aquí tienes una lista completa de las pistas y coches disponibles en el modo Vanilla de Assetto Corsa.
+#### **Consejos de Seguridad y Mejores Prácticas**
 
-### Lista Completa de Pistas (Vanilla)
+- **Cambia la Contraseña de Admin por Defecto**: Después del primer inicio de sesión, cambia la contraseña por defecto para asegurar tu servidor.
+- **Revisa los Puertos Abiertos**: Asegúrate de que solo los puertos necesarios estén abiertos en el firewall del servidor para evitar posibles vulnerabilidades.
+- **Mantén el Software Actualizado**: Asegúrate de que tanto el Assetto Server Manager como el Panel de HomelabProjects estén siempre actualizados para tener las últimas mejoras de seguridad y funcionalidad.
 
-| Nombre de la Pista        | Descripción                                                                                     |
-|---------------------------|-------------------------------------------------------------------------------------------------|
-| `imola`                   | Autodromo Internazionale Enzo e Dino Ferrari, una pista histórica en Italia.                    |
-| `monza`                   | Autodromo Nazionale Monza, conocida por su velocidad y largas rectas.                           |
-| `nurburgring`             | Nürburgring Nordschleife, una pista desafiante y larga en Alemania.                             |
-| `silverstone`             | Silverstone Circuit, una pista histórica del Reino Unido.                                       |
-| `spa`                     | Spa-Francorchamps, una de las pistas más icónicas del mundo situada en Bélgica.                 |
-| `mugello`                 | Circuito del Mugello, una pista técnica ubicada en Italia.                                      |
-| `barcelona`               | Circuit de Barcelona-Catalunya, conocido por su combinación de curvas de alta y baja velocidad.  |
-| `brands_hatch`            | Brands Hatch, un circuito británico corto y técnico.                                            |
-| `laguna_seca`             | WeatherTech Raceway Laguna Seca, famosa por su curva de sacacorchos.                            |
-| `monza66`                 | Versión histórica del circuito de Monza de 1966.                                                |
-| `vallelunga`              | Autodromo Vallelunga Piero Taruffi, un circuito técnico en Italia.                              |
-| `zandvoort`               | Circuit Zandvoort, un circuito técnico en los Países Bajos con muchas elevaciones.              |
-
-### Lista Completa de Coches (Vanilla)
-
-| Nombre del Coche             | Descripción                                                                                       |
-|------------------------------|---------------------------------------------------------------------------------------------------|
-| `abarth500`                  | Abarth 500 Esseesse, un compacto deportivo con gran manejo.                                       |
-| `bmw_m3_e30`                 | BMW M3 E30, un coche clásico de carreras con tracción trasera.                                    |
-| `bmw_m3_e92`                 | BMW M3 E92, una versión moderna y más potente del M3.                                             |
-| `ferrari_458`                | Ferrari 458 Italia, un superdeportivo italiano conocido por su manejo ágil.                       |
-| `lotus_evora`                | Lotus Evora GTE, un coche deportivo ligero diseñado para un manejo preciso.                       |
-| `porsche_911_gt3`            | Porsche 911 GT3, un coche deportivo icónico con tracción trasera y gran potencia.                 |
-| `audi_r8_lms`                | Audi R8 LMS, un coche de carreras de alto rendimiento con tracción total.                         |
-| `pagani_zonda_r`             | Pagani Zonda R, un coche de pista ultra-exclusivo y rápido.                                       |
-| `mclaren_mp412c`             | McLaren MP4-12C, un superdeportivo británico con un gran equilibrio de potencia y manejo.          |
-| `mercedes_sls_amg`           | Mercedes-Benz SLS AMG, un coche deportivo alemán con un potente motor V8.                         |
-| `lamborghini_huracan_gt3`    | Lamborghini Huracán GT3, un coche de carreras basado en el superdeportivo Huracán.                |
-| `ferrari_f40`                | Ferrari F40, uno de los superdeportivos más icónicos de la década de 1980.                        |
-| `alfa_romeo_giulietta_qv`    | Alfa Romeo Giulietta Quadrifoglio Verde, un coche deportivo compacto con tracción delantera.      |
-| `toyota_gt86`                | Toyota GT86, un coche deportivo ligero con tracción trasera y gran manejo.                        |
-| `mazda_mx5`                  | Mazda MX-5, un pequeño coche deportivo muy popular conocido por su agilidad y equilibrio.         |
-
-##
-
- Cómo Subir Pistas y Coches Personalizados
-
-### Subir Pistas
-
-Para añadir una pista nueva a tu servidor de Assetto Corsa, sigue estos pasos:
-
-1. **Descarga la Pista**: Encuentra y descarga la pista que deseas añadir desde un sitio de confianza, como RaceDepartment.
-   
-2. **Preparar la Pista**: Asegúrate de que la pista descargada esté en formato compatible (normalmente una carpeta con archivos necesarios).
-
-3. **Sube la Pista al Servidor**:
-   - Accede a [Panel.Homelabprojects.uk](https://Panel.Homelabprojects.uk).
-   - Selecciona tu servidor de Assetto Corsa.
-   - Navega a la sección `Archivos` y luego a la carpeta `/home/container/content/tracks/`.
-   - Sube la carpeta completa de la pista que has descargado a esta ubicación.
-
-4. **Configura la Pista en `server_cfg.ini`**:
-   - Navega a la carpeta `/home/container/cfg/` y abre el archivo `server_cfg.ini`.
-   - Encuentra la línea `TRACK=` y reemplázala con el nombre de la nueva pista (por ejemplo, `TRACK=monza`).
-
-5. **Reinicia el Servidor**: Después de hacer los cambios, reinicia tu servidor para aplicar la nueva configuración.
-
-### Subir Coches
-
-Para añadir coches personalizados a tu servidor, sigue estos pasos:
-
-1. **Descarga el Coche**: Encuentra y descarga el coche que deseas añadir desde un sitio de confianza.
-
-2. **Preparar el Coche**: Asegúrate de que el coche descargado esté en formato compatible (normalmente una carpeta con archivos necesarios).
-
-3. **Sube el Coche al Servidor**:
-   - Accede a [Panel.Homelabprojects.uk](https://Panel.Homelabprojects.uk).
-   - Selecciona tu servidor de Assetto Corsa.
-   - Navega a la sección `Archivos` y luego a la carpeta `/home/container/content/cars/`.
-   - Sube la carpeta completa del coche que has descargado a esta ubicación.
-
-4. **Configura el Coche en `server_cfg.ini`**:
-   - Ve a la carpeta `/home/container/cfg/` y abre `server_cfg.ini`.
-   - Encuentra la línea `CARS=` y añade el nombre del coche descargado. Puedes listar varios coches separados por comas (por ejemplo, `CARS=ferrari_458,bmw_m3_e30`).
-
-5. **Reinicia el Servidor**: Después de añadir nuevos coches, reinicia tu servidor para que los cambios surtan efecto.
-
-## Consejos y Trucos Adicionales
-
-- **Realiza Copias de Seguridad**: Siempre realiza copias de seguridad de tus archivos de configuración antes de hacer cualquier cambio.
-- **Verifica Compatibilidad**: Asegúrate de que todas las pistas y coches personalizados sean compatibles con la versión de Assetto Corsa que estás utilizando en tu servidor.
-- **Monitorea el Rendimiento**: Después de añadir nuevas pistas y coches, observa el rendimiento del servidor y ajusta las configuraciones si es necesario para evitar lag o problemas de conexión.
+Siguiendo esta guía, podrás gestionar y configurar tu servidor de Assetto Corsa de manera eficiente y segura utilizando el Panel de HomelabProjects y Assetto Server Manager.
