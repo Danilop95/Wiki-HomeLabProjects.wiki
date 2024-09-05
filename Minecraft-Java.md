@@ -4,6 +4,8 @@
 
 La pestaña "Console" permite ejecutar comandos únicos para el servidor de Minecraft Java. Aquí tienes una lista de los más importantes y su descripción:
 
+![image](https://github.com/user-attachments/assets/e4e63cec-deb6-493e-a5d4-39b8cb914252)
+
 - **/op [jugador]:** Otorga privilegios de operador a un jugador.
 - **/deop [jugador]:** Retira los privilegios de operador de un jugador.
 - **/whitelist add [jugador]:** Añade un jugador a la lista blanca.
@@ -16,6 +18,8 @@ La pestaña "Console" permite ejecutar comandos únicos para el servidor de Mine
 - **/gamemode [modo] [jugador]:** Cambia el modo de juego de un jugador (creativo, supervivencia, etc.).
 
 ## Versión
+
+![image](https://github.com/user-attachments/assets/5e595381-8cad-4efd-bf5e-3908b7feb9c1)
 
 En esta pestaña puedes configurar tanto la versión del servidor como el tipo específico. Algunas opciones son:
 
